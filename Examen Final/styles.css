@@ -1,0 +1,78 @@
+:root {
+    --color-primario: #5c7795;      
+    --color-secundario: #f0ad00;    
+    --color-fondo: #f4f6f8;         
+    --color-borde-card: #dfe4ea;
+}
+
+body {
+    background-color: var(--color-fondo);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #2c3e50;
+}
+
+/* Utilidades de marca */
+.bg-construccion {
+    background-color: var(--color-primario) !important;
+}
+
+.text-construccion {
+    color: var(--color-primario) !important;
+}
+
+.btn-construccion {
+    background-color: var(--color-primario);
+    color: #ffffff;
+    border: none;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-construccion:hover {
+    background-color: #7aa9df;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Sección Hero / Explicativa */
+.hero-section {
+    background: linear-gradient(135deg, rgba(36, 48, 61, 0.96) 0%, rgba(44, 62, 80, 0.92) 100%);
+    border-bottom: 5px solid var(--color-secundario);
+}
+
+.lista-caracteristicas li {
+    margin-bottom: 0.45rem;
+    font-size: 0.98rem;
+}
+
+/* Tarjetas de Personal */
+.user-card {
+    border: 1px solid var(--color-borde-card);
+    border-top: 4px solid var(--color-secundario);
+    border-radius: 0.6rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: #ffffff;
+}
+
+.user-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(31, 45, 61, 0.12);
+}
+
+.badge-cargo {
+    background-color: #e9eef3;
+    color: var(--color-primario);
+    font-weight: 600;
+    font-size: 0.82rem;
+}
+
+/* Ajustes responsivos adicionales */
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 1.9rem;
+    }
+
+    .btn-construccion,
+    #btnLimpiar {
+        width: 100%;
+    }
+}
