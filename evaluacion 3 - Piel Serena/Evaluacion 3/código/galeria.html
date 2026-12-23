@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Conoce los servicios de cuidado y bienestar de Piel Serena.">
+    <title>Galería | Piel Serena</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="cabecera-personalizada">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <a class="marca" href="inicio.html">
+                <img class="logo" src="imagenes/logo.jpg" alt="Logo de Piel Serena">
+                <span class="nombre-marca">Piel Serena</span>
+            </a>
+            <nav aria-label="Menú principal">
+                <ul class="nav menu-personalizado">
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicio.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link activo" href="galeria.html" aria-current="page">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="emprende.html">Emprende</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <section class="galeria-seccion">
+            <div class="text-center mb-5">
+                <span class="sobrelinea">PIEL SERENA</span>
+                <h1 class="titulo-galeria">Nuestra Galería</h1>
+                <p class="descripcion-galeria">
+                    Conoce nuestros espacios, tratamientos
+                    y momentos de bienestar.
+                </p>
+            </div>
+
+            <div class="row g-4 galeria-bootstrap" id="galeriaGrilla">
+                <div class="col-12 col-md-6 col-lg-3 columna-galeria">
+                    <div class="card tarjeta-galeria h-100"
+                         data-titulo="Limpieza Facial Profunda"
+                         data-consiste="Higiene facial, exfoliación suave y descongestión para renovar la textura del rostro."
+                         data-duracion="60 minutos"
+                         data-activos="Niacinamida, ácido hialurónico y extractos calmantes">
+                        <img src="imagenes/foto1.jpg" class="card-img-top galeria-foto" alt="Limpieza facial profunda en Piel Serena">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <h2 class="h6 card-title mb-2">Limpieza Facial</h2>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-eliminar-foto mt-2">Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 columna-galeria">
+                    <div class="card tarjeta-galeria h-100"
+                         data-titulo="Hidratación Intensiva"
+                         data-consiste="Reposición hídrica profunda para devolver elasticidad y confort a pieles deshidratadas."
+                         data-duracion="50 minutos"
+                         data-activos="Ácido hialurónico, pantenol y glicerina">
+                        <img src="imagenes/foto2.jpg" class="card-img-top galeria-foto" alt="Hidratación facial intensiva">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <h2 class="h6 card-title mb-2">Hidratación Intensiva</h2>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-eliminar-foto mt-2">Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 columna-galeria">
+                    <div class="card tarjeta-galeria h-100"
+                         data-titulo="Luminosidad con Vitamina C"
+                         data-consiste="Protocolo antioxidante orientado a unificar el tono y aportar luminosidad natural."
+                         data-duracion="55 minutos"
+                         data-activos="Vitamina C estabilizada y ácido ferúlico">
+                        <img src="imagenes/foto3.jpg" class="card-img-top galeria-foto" alt="Tratamiento facial con vitamina C">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <h2 class="h6 card-title mb-2">Luminosidad Facial</h2>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-eliminar-foto mt-2">Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 columna-galeria">
+                    <div class="card tarjeta-galeria h-100"
+                         data-titulo="Control de Brillo y Poros"
+                         data-consiste="Equilibrio seborregulador y purificación suave para pieles mixtas o con tendencia a impurezas."
+                         data-duracion="50 minutos"
+                         data-activos="Ácido salicílico, niacinamida y zinc">
+                        <img src="imagenes/foto4.jpg" class="card-img-top galeria-foto" alt="Tratamiento facial purificante">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <h2 class="h6 card-title mb-2">Equilibrio y Poros</h2>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-eliminar-foto mt-2">Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 columna-galeria">
+                    <div class="card tarjeta-galeria h-100"
+                         data-titulo="Renovación Celular"
+                         data-consiste="Protocolo revitalizante enfocado en textura, firmeza y suavidad cutánea."
+                         data-duracion="60 minutos"
+                         data-activos="Ácido hialurónico, péptidos y niacinamida">
+                        <img src="imagenes/foto5.jpg" class="card-img-top galeria-foto" alt="Protocolo de renovación facial">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <h2 class="h6 card-title mb-2">Renovación Facial</h2>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-eliminar-foto mt-2">Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 columna-galeria">
+                    <div class="card tarjeta-galeria h-100"
+                         data-titulo="Calma y Barrera Cutánea"
+                         data-consiste="Sesión suave para aliviar tirantez, enrojecimiento y fortalecer la barrera de la piel."
+                         data-duracion="45 minutos"
+                         data-activos="Ceramidas, centella asiática y pantenol">
+                        <img src="imagenes/foto6.jpg" class="card-img-top galeria-foto" alt="Cuidado calmante para la barrera cutánea">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <h2 class="h6 card-title mb-2">Calma Cutánea</h2>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-eliminar-foto mt-2">Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 columna-galeria">
+                    <div class="card tarjeta-galeria h-100"
+                         data-titulo="Masoterapia Facial Relajante"
+                         data-consiste="Masaje facial descontracturante y drenante para liberar tensión y mejorar la microcirculación."
+                         data-duracion="40 minutos"
+                         data-activos="Aceite vegetal ligero y ácido hialurónico">
+                        <img src="imagenes/foto7.jpg" class="card-img-top galeria-foto" alt="Masoterapia facial relajante">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <h2 class="h6 card-title mb-2">Masoterapia Facial</h2>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-eliminar-foto mt-2">Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 columna-galeria">
+                    <div class="card tarjeta-galeria h-100"
+                         data-titulo="Cabina y Bienestar"
+                         data-consiste="Espacio preparado para protocolos faciales personalizados en un entorno tranquilo."
+                         data-duracion="Según protocolo (45 a 60 min)"
+                         data-activos="Seleccionados según evaluación de piel">
+                        <img src="imagenes/foto8.jpg" class="card-img-top galeria-foto" alt="Espacio de cabina en Piel Serena">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <h2 class="h6 card-title mb-2">Espacio Piel Serena</h2>
+                            <button type="button" class="btn btn-sm btn-outline-danger btn-eliminar-foto mt-2">Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="ventana-modal" id="modalDetalle" aria-hidden="true">
+        <div class="caja-modal">
+            <button type="button" class="btn-cerrar-modal" id="btnCerrarDetalle" aria-label="Cerrar ventana">&times;</button>
+            <h2 class="h4 mb-3" id="detalleTitulo"></h2>
+            <p class="mb-2"><strong>En qué consiste:</strong> <span id="detalleConsiste"></span></p>
+            <p class="mb-2"><strong>Duración:</strong> <span id="detalleDuracion"></span></p>
+            <p class="mb-0"><strong>Principios activos:</strong> <span id="detalleActivos"></span></p>
+        </div>
+    </div>
+
+    <footer class="pie-personalizado text-center py-4">
+        <p class="mb-0">&copy; 2026 Piel Serena. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        const grillaGaleria = document.getElementById("galeriaGrilla");
+        const modalDetalle = document.getElementById("modalDetalle");
+        const btnCerrarDetalle = document.getElementById("btnCerrarDetalle");
+
+        const detalleTitulo = document.getElementById("detalleTitulo");
+        const detalleConsiste = document.getElementById("detalleConsiste");
+        const detalleDuracion = document.getElementById("detalleDuracion");
+        const detalleActivos = document.getElementById("detalleActivos");
+
+        // Muestra los detalles de la tarjeta seleccionada.
+        function abrirModal(tarjeta) {
+            detalleTitulo.textContent = tarjeta.dataset.titulo;
+            detalleConsiste.textContent = tarjeta.dataset.consiste;
+            detalleDuracion.textContent = tarjeta.dataset.duracion;
+            detalleActivos.textContent = tarjeta.dataset.activos;
+
+            modalDetalle.classList.add("activa");
+            modalDetalle.setAttribute("aria-hidden", "false");
+        }
+
+        // Oculta la ventana de detalles.
+        function cerrarModal() {
+            modalDetalle.classList.remove("activa");
+            modalDetalle.setAttribute("aria-hidden", "true");
+        }
+
+        // Quita la tarjeta seleccionada de la página.
+        function eliminarElemento(elemento) {
+            elemento.remove();
+        }
+
+        // Abre el detalle o elimina la tarjeta según el elemento pulsado.
+        grillaGaleria.addEventListener("click", (evento) => {
+            const botonEliminar = evento.target.closest(".btn-eliminar-foto");
+            if (botonEliminar) {
+                evento.stopPropagation();
+                const columna = botonEliminar.closest(".columna-galeria");
+                if (columna) {
+                    eliminarElemento(columna);
+                }
+                return;
+            }
+
+            const tarjeta = evento.target.closest(".tarjeta-galeria");
+            if (tarjeta) {
+                abrirModal(tarjeta);
+            }
+        });
+
+        // Cierra el detalle con el botón, fuera de la ventana o con Escape.
+        btnCerrarDetalle.addEventListener("click", cerrarModal);
+
+        modalDetalle.addEventListener("click", (evento) => {
+            if (evento.target === modalDetalle) {
+                cerrarModal();
+            }
+        });
+
+        document.addEventListener("keydown", (evento) => {
+            if (evento.key === "Escape" && modalDetalle.classList.contains("activa")) {
+                cerrarModal();
+            }
+        });
+    </script>
+</body>
+</html>
